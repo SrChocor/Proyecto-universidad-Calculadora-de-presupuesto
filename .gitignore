@@ -1,0 +1,9 @@
+# Archivos compilados y generados por NetBeans
+/build/
+/dist/
+nbproject/private/
+*.class
+
+# Logs y temporales
+*.log
+*.tmp
